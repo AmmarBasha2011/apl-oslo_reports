@@ -1,0 +1,20 @@
+{
+  "name": "oslo_reports",
+  "package": "oslo.reports",
+  "version": "1.0.0",
+  "title": "مكتبة oslo_reports — مكتبة oslo_reports للغة APL للغة APL",
+  "description": "مكتبة oslo_reports للغة APL. كلمات عربية للغة APL تلف حزمة oslo_reports.",
+  "entry": "oslo_reports_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "oslo.reports"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "oslo_reports"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-oslo_reports"
+}
